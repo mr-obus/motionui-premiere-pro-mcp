@@ -10,13 +10,13 @@ Website: https://www.motionui.net/help/premiere-pro-mcp
 
 ## Free and Pro
 
-Claude Code and Codex can use MotionUI's basic After Effects tools without a license: comps, layers, keyframes, easing, animation presets, basic text effects, rectangle rigs and frame renders. MotionUI Pro adds file import, the Figma import, sequencing, camera moves, cursors, Proximity, Pins&Grid, Matchcut, all text effects, reference analysis, scene review and all Premiere Pro tools.
+Claude Code and Codex need MotionUI Pro for every Premiere Pro and After Effects tool, except the status check (`premiere_status` and `get_status`).
 
 Plans: https://www.motionui.net/pro
 
 ## Tools
 
-33 tools in the current release (MotionUI for Premiere 2.0.2). All of them need MotionUI Pro, except `premiere_status`.
+33 tools in the current release (MotionUI for Premiere 2.0.5, MotionUI app 2.0.20). All of them need MotionUI Pro, except `premiere_status`.
 
 | Area | Tools |
 |---|---|
@@ -34,7 +34,7 @@ Plans: https://www.motionui.net/pro
 * Adobe Premiere Pro 2026 (version 26.0 or newer) on Mac or Windows
 * The MotionUI app 2.0 or newer and MotionUI Pro
 * Claude Code or Codex
-* Optional: your own OpenAI API key for transcripts with the timing of every word
+* Optional but recommended: your own OpenAI API key for more accurate transcripts. Without one, MotionUI uses Premiere's built-in speech-to-text (Premiere Pro 26.3 or newer).
 
 ## Set it up
 
